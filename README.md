@@ -7,6 +7,7 @@ I build **AI voice agents, automation systems, chatbots and AI web applications*
 Before AI, I spent 10 years in clinical research and project management. That's why I map the process first, plan for what goes wrong, and own delivery from scoping to post-launch support.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio_&_case_studies-0d121b?style=for-the-badge&logo=vercel&logoColor=white)](https://krishna-portfolio-v87k.vercel.app)
+[![Project showcase](https://img.shields.io/badge/Project_showcase-1d4ed8?style=for-the-badge&logo=vercel&logoColor=white)](https://krishna-project-showcase.vercel.app)
 ![Location](https://img.shields.io/badge/Ahmedabad,_India-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Status](https://img.shields.io/badge/Available_for_projects-15803d?style=for-the-badge)
 
@@ -77,6 +78,8 @@ Client and product code stays in private repositories. Each project below has it
 - [Property registration data platform](https://www.youtube.com/watch?v=63qw4Nj3W4g)
 
 More case studies, call recordings and demo videos: **[krishna-portfolio-v87k.vercel.app](https://krishna-portfolio-v87k.vercel.app)**
+
+All 50+ projects by industry and platform: **[krishna-project-showcase.vercel.app](https://krishna-project-showcase.vercel.app)**
 
 ---
 
