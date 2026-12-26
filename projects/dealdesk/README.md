@@ -82,6 +82,12 @@ flowchart LR
 | No version history | Versions with one-click restore |
 | No pipeline view | Table and Kanban from Discovery to Signed |
 
+## Video walkthrough
+
+[![DealDesk: video walkthrough](https://img.youtube.com/vi/vPOnRwsMUNE/hqdefault.jpg)](https://www.youtube.com/watch?v=vPOnRwsMUNE)
+
+Full walkthrough: from meeting notes to proposal and agreement (8:33)
+
 ## Screenshots
 
 | | |

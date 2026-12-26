@@ -33,13 +33,17 @@ Before AI, I spent 10 years in clinical research and project management. That's 
 
 ## Featured projects
 
-The code for client and product work stays in private repositories. Each project below has its own page explaining the problem, what I built, the architecture and the results.
+Client and product code stays in private repositories. Each project below has its own page with the problem, what I built, an architecture diagram, screenshots and, where there is one, a video walkthrough.
 
-### AI web applications
+### AI web applications and products
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**DealDesk**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/dealdesk) | Meeting-to-proposal CRM: sales calls synced from Fathom, branded proposals and agreements in one click | Next.js · Supabase · n8n · OpenAI |
+| [**Medical Affairs Studio**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/medical-affairs-studio) | AI medical writing: protocols, IBs, ICFs and CSRs drafted in the sponsor's Word template, every number traced to its source | Next.js · Supabase · Claude API |
+| [**LuminaMed AI**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/luminamed) | Research-to-slide-deck platform: agents search PubMed and other libraries and build citation-linked decks for MLR review | Python · FastAPI · Next.js · Supabase |
+| [**EC Desk**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/ec-desk) | Ethics committee platform: study files, 30-day review clock, quorum by role, votes, signing and safety reports | Next.js · Supabase · Edge Functions |
+| [**DealDesk**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/dealdesk) | Meeting-to-proposal CRM: sales calls synced, branded proposals and agreements in one click | Next.js · Supabase · n8n · OpenAI |
+| [**Voice Agent Analytics Dashboard**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/voice-agent-analytics-dashboard) | Calls, bookings, missed calls and AI insights from Retell, Vapi and Bolna in one dashboard | React · n8n · Claude API |
 | [**Clinical Budget & Forecasting**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/clinical-budget-forecasting) | Finance platform for CROs: study budgets, site payments, monthly reforecasts, revenue, cash and scenarios | Next.js · Supabase · 206 tests |
 | [**ClinTrial Studio**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/clinical-trial-studio) | Medical affairs and ClinOps suite: protocol, AI-assisted documents, QC, site monitoring, literature search | Next.js · Supabase · LLM APIs |
 | [**Welfare Command Centre**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/welfare-command-centre) | Bilingual emergency-appeal platform for 550+ police officers with verified payments and WhatsApp reminders | Next.js · Supabase · WhatsApp API |
@@ -48,10 +52,29 @@ The code for client and product work stays in private repositories. Each project
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Patient Support Call Centre**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/patient-support-voice-agents) | 3 connected voice agents in 11 Indian languages: enrolment, diet assessment, day-60 review | Sarvam AI · n8n · MongoDB |
 | [**AI Dental Receptionist**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/ai-dental-receptionist) | 24/7 receptionist booking live in Open Dental and Eaglesoft | Retell AI · ElevenLabs · n8n |
+| [**Patient Support Call Centre**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/patient-support-voice-agents) | 3 connected voice agents in 11 Indian languages: enrolment, diet assessment, day-60 review | Sarvam AI · n8n · MongoDB |
+| [**Multilingual AI Contact Center**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/multilingual-ai-contact-center) | Inbound agent in English, Telugu, Hindi and Kannada that qualifies distributors and transfers to sales | Bolna.ai · n8n |
+| [**Doctor Outreach Campaign**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/doctor-outreach-campaign) | 2,000+ doctors called in 3 languages: 200+ hot leads, 95 live transfers, consent logged | Bolna.ai · n8n · WhatsApp |
 | [**60-Second AI Setter**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/ai-setter) | Calls every ad lead within 60 seconds, then runs a WhatsApp show-up sequence | Sarvam AI · n8n · WhatsApp |
 | [**Overseas Jobs Voice Agent**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/overseas-jobs-voice-agent) | 24/7 Hindi, English and Marathi enquiry agent screening candidates from a live vacancy sheet | Sarvam AI · n8n · Google Sheets |
+
+### Chat agents and automation
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**WhatsApp AI Sales Agent**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/whatsapp-ai-sales-agent) | Meta Ads leads messaged in seconds, AI agent with memory, hand-off in Chatwoot | n8n · WhatsApp · Chatwoot |
+| [**LinkedIn Outreach Automation**](https://github.com/krishnamaurya4/krishnamaurya4/tree/main/projects/linkedin-outreach-automation) | Personalised invites and openers, AI replies with full chat history, human hand-off | n8n · Unipile · Zoho CRM |
+
+## Video walkthroughs
+
+- [Meeting-to-proposal platform (DealDesk)](https://www.youtube.com/watch?v=vPOnRwsMUNE)
+- [Voice agent analytics dashboard](https://www.youtube.com/watch?v=fY_DENFXErk)
+- [WhatsApp AI sales agent with Chatwoot](https://www.youtube.com/watch?v=bu0GF26Cbig)
+- [LinkedIn outreach automation](https://www.youtube.com/watch?v=xMv5s29sua0)
+- [Website support chatbot with Chatwoot](https://www.youtube.com/watch?v=gKW8CvlGcPU)
+- [Job market scraper across 100+ keywords](https://www.youtube.com/watch?v=_vScqgA3x2s)
+- [Property registration data platform](https://www.youtube.com/watch?v=63qw4Nj3W4g)
 
 More case studies, call recordings and demo videos: **[krishna-portfolio-v87k.vercel.app](https://krishna-portfolio-v87k.vercel.app)**
 
@@ -98,7 +121,7 @@ More case studies, call recordings and demo videos: **[krishna-portfolio-v87k.ve
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Python](https://img.shields.io/badge/Python_(learning)-3776AB?style=flat-square&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Business systems**
 
@@ -115,7 +138,7 @@ More case studies, call recordings and demo videos: **[krishna-portfolio-v87k.ve
 ## Currently
 
 - Building AI voice agents and automations as an independent consultant
-- Learning Python and data analysis (Pandas, NumPy); Python projects coming soon
+- Building my own products for clinical research teams: Medical Affairs Studio, LuminaMed AI and EC Desk
 
 ## Certifications
 
